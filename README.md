@@ -1,6 +1,6 @@
 # VisorCast
 <p align="center">
-  <img src="Assets/QuestCast%20Streaming%20Logo.png" alt="QuestCast Logo" width="500">
+  <img src="Assets/VisorCast-LOGO.png" alt="VisorCast Logo" width="500">
 </p>
 VisorCast is a PURE standalone .apk file to setup streaming! its simple and connects straight to local servers so we dont get any of your Data AT ALL!
 
